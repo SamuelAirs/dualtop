@@ -6,16 +6,20 @@ title: Dualtop support
 
 Dualtop turns your iPhone, and especially the foldable iPhone Duo, into a little laptop for your computers: your PC and Mac a tap away, and a workspace of its own for when you're not connected. Here's how to connect each, and what to try when something doesn't work.
 
+Not got it yet? [Get Dualtop on the App Store](https://apps.apple.com/app/id6828438442) (free, for iPhone and iPad), and for a Windows PC, [Dualtop for Windows](pc).
+
 ## Connect to a computer
 
-Open **Remote** in Dualtop (the first tool along the bottom) and choose **Add a computer**.
+Open **Remote** in Dualtop, the list of your computers (the first tool along the bottom), and choose **Add a computer**.
+
+The phone and the computer need to be on the same network, or joined by your own VPN.
 
 ### Any Windows PC (Home or Pro): Dualtop for Windows
 
-Dualtop's own connection, with smooth video, the PC's sound and game controllers.
+Dualtop's own connection, with smooth video, and with Dualtop Plus the PC's sound and game controllers.
 
-1. On the PC, download **Dualtop for Windows** from [github.com/SamuelAirs/dualtop-windows](https://github.com/SamuelAirs/dualtop-windows/releases) and run it. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**: the installer isn't signed yet.
-2. Click Dualtop's icon by the PC's clock and choose **Pair a phone**.
+1. On the PC, open **[samuelairs.github.io/dualtop/pc](pc)**, download **Dualtop for Windows** and run it. It isn't code-signed yet, so Windows asks a few questions on the way in ("Windows protected your PC": **More info**, then **Run anyway**); that page describes each one.
+2. When it's installed, a pairing page opens on the PC with a code. Later, to pair another phone: click Dualtop's icon by the PC's clock and choose **Pair a phone**.
 3. On the phone, choose **Dualtop for Windows**, then **Pair with your PC**, and scan the code the PC shows.
 
 ### Windows Pro: Remote Desktop
@@ -30,7 +34,7 @@ Dualtop's own connection, with smooth video, the PC's sound and game controllers
 1. On the Mac: **System Settings > General > Sharing > Screen Sharing**, turned on.
 2. In Remote, Macs sharing their screens nearby are listed under **Nearby**. Pick yours and sign in with the Mac's own user name and password.
 
-### Linux or a Raspberry Pi: VNC
+### Linux: VNC
 
 Turn on its VNC server with a VNC password, then choose **Mac or VNC** in Remote and enter its address. Leave the user name empty.
 
@@ -39,11 +43,18 @@ Turn on its VNC server with a VNC password, then choose **Mac or VNC** in Remote
 - **Clicking:** tap the trackpad. Right-click: tap with two fingers, or tap its bottom-right corner.
 - **Dragging:** tap, then touch again and slide. Or rest a thumb on the bottom of the trackpad and slide another finger.
 - **The ••• menu:** Ctrl+Alt+Del, paste from the phone, switching between open computers, Dualtop's own workspace, and disconnecting.
-- **A bigger screen:** start Screen Mirroring to an Apple TV from Control Center, or plug in a monitor or TV by cable. The computer moves to the big screen at full size, and the phone becomes its keyboard and trackpad.
+- **A bigger screen** (Dualtop Plus): start Screen Mirroring to an Apple TV from Control Center, or plug in a monitor or TV by cable. The computer moves to the big screen at full size, and the phone becomes its keyboard and trackpad.
+- **An Apple Pencil as a pen** (Dualtop Plus, with Dualtop for Windows): the Pencil draws on the PC as a pen, with pressure and tilt, in Windows programs that take one.
+
+## Free, and Dualtop Plus
+
+Dualtop is free for good with its workspace and one computer, by any of the ways above, with the full keyboard, the trackpad and every layout. Dualtop Plus is one payment, with no subscription: **Settings > Dualtop Plus** in the app. It adds more computers and computers in windows, moving files, the PC's sound and game controllers, the Apple Pencil as a pen, and the big screen.
 
 ## Moving files
 
-**With Dualtop for Windows** (version 0.9.0 or later on the PC):
+Moving files is part of Dualtop Plus.
+
+**With Dualtop for Windows:**
 
 - **Phone to PC:** while connected, open the **•••** menu and choose **Send a file to the PC…**, then pick the file. The PC asks "Save it?" and puts it in Downloads, or in the folder chosen there.
 - **PC to phone:** click Dualtop's icon by the PC's clock and choose **Send a file to the phone…**. It lands in **Files > Downloads** in Dualtop.
@@ -58,7 +69,9 @@ Turn on its VNC server with a VNC password, then choose **Mac or VNC** in Remote
 
 ## When something doesn't work
 
-- **"Can't be reached":** the phone and computer must be on the same network, or connected through your VPN. Check that iOS allowed Dualtop on the local network: **Settings > Privacy & Security > Local Network**.
+- **"Can't be reached":** the phone and computer must be on the same network, or connected through your VPN. Check that iOS allowed Dualtop on the local network: **Settings > Privacy & Security > Local Network**. A guest Wi-Fi that keeps its devices apart won't let the phone find the PC.
+- **Windows won't run Dualtop for Windows:** it isn't code-signed yet. "Windows protected your PC" has **More info**, then **Run anyway**. If the message names **Smart App Control**, Windows gives no way past it for one program, and Dualtop for Windows can't be installed on that PC for now; Remote Desktop still works on Windows Pro. Each question Windows asks is on the [download page](pc).
+- **The phone doesn't find the PC to pair:** look for Dualtop's icon by the PC's clock (maybe under the **^** arrow). If it isn't there, open **Dualtop** from the Start menu. Then choose **Pair a phone** from the icon and scan the code.
 - **Remote Desktop refuses the sign-in:** check the user name and password as above. Remote Desktop needs Windows Pro or higher. On Windows Home, use Dualtop for Windows.
 - **"The certificate isn't the one it had before":** Windows renews its Remote Desktop certificate every few months. If that's all it is, edit the computer in Remote and choose **Trust its new certificate**.
 - **Anything else:** open Dualtop's **Settings > Diagnostics** and choose **Copy all**, then send it along with what you tried. It contains connection steps only: no passwords, keys or account names.

@@ -5,21 +5,21 @@ title: Dualtop privacy policy
 # Privacy policy
 
 **Dualtop** (the iPhone and iPad app) and **Dualtop for Windows** (the program for your PC)
-Effective October 29, 2026 · updated October 31, 2026 (the drive's free space; files and clipboard history)
+Effective October 29, 2026 · updated December 19, 2026 (wording only: Dualtop's own side is called its workspace, and its Diagnostics leave the phone only when you send them)
 
 The short version: Dualtop collects nothing about you. There's no account, no analytics, no ads and no tracking, and there are no Dualtop servers. What you make and what you connect to stays between your own devices.
 
 ## What stays on your phone
 
-- **The desktop's documents and settings:** notes, files, saved windows, your choices in Settings. They're kept in the app's own storage on the phone, and the Files app can see them.
+- **The workspace's documents and settings:** notes, files, saved windows, your choices in Settings. They're kept in the app's own storage on the phone, and the Files app can see them.
 - **The computers you add in Remote:** their names, addresses and user names. Their passwords are kept in the phone's keychain, only on that phone.
 - **Pairing with Dualtop for Windows:** the key that lets your phone and PC recognise each other is in the phone's keychain, and on the PC it's sealed to that PC.
-- **Diagnostics** (Settings > Diagnostics): a short record of connection steps, to help when something doesn't work. It never holds passwords, keys or account names. It stays on the phone, and only goes anywhere if you copy it and send it yourself.
+- **Diagnostics** (Settings > Diagnostics): a short record of connection steps, to help when something doesn't work. It never holds passwords, keys or account names. It stays on the phone, and only goes anywhere if you send it yourself.
 
 ## What connects to what
 
 - **Your computers.** Remote Desktop, VNC and Dualtop for Windows connect straight from your phone to the computers you choose, on your network or over your own VPN. Nothing passes through anyone else's server.
-- **Email.** The desktop's Mail writes the message, and the phone's own Mail sends it; you press Send there.
+- **Email.** The workspace's Mail writes the message, and the phone's own Mail sends it; you press Send there.
 - **The browser.** The pages you visit, and your chosen search engine, see your visits as they would in any browser.
 - **Finding your computers.** The app looks for Dualtop for Windows and Macs sharing their screens on your local network (Bonjour). iOS asks your permission first.
 - **Updates on the PC.** Dualtop for Windows asks GitHub whether a newer version exists. GitHub sees that request, as with any website. Nothing about you or your PC is sent.
@@ -48,7 +48,7 @@ Files move between the phone and a computer only in the ways you choose:
 
 ## Clipboard history
 
-The Clipboard app (Win+V) lists the last things you copied. It's kept only in the phone's memory while Dualtop is open, and is gone when it quits. Anything a password manager marks as concealed is left out.
+The workspace's Clipboard (Win+V) lists the last things you copied. It's kept only in the phone's memory while Dualtop is open, and is gone when it quits. Anything a password manager marks as concealed is left out.
 
 ## Children
 
