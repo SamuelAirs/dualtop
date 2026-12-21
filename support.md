@@ -10,7 +10,7 @@ Not got it yet? [Get Dualtop on the App Store](https://apps.apple.com/app/id6828
 
 ## Connect to a computer
 
-Open **Remote** in Dualtop, the list of your computers (the first tool along the bottom), and choose **Add a computer**.
+Dualtop opens on **Remote**, the list of your computers (if its workspace is showing instead, Remote is the first tool in the row along the bottom). Choose **Add a computer**.
 
 The phone and the computer need to be on the same network, or joined by your own VPN.
 

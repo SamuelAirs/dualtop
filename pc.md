@@ -7,8 +7,10 @@ SHA-256 below name one release (now 0.10.4). Change all four together, in the sa
 as the GitHub release. From 0.11.0 the program also answers on Tailscale's adapter when Tailscale
 is on the PC: add that to the firewall line under "What it puts on your PC" then. The page as
 prepared for 0.12.0 (all four, and that line) is in commit bb98e87: `git show bb98e87:site/pc.md`.
-Step 3 says "open Remote" because the App Store's 1.0 opens on its workspace until a computer is added. The Dualtop app
-(from 1.1) shows this page's address, so the page must stay at /pc.
+Step 3: the App Store's 1.0.0 (build 137, commit fd58862) opens on Remote, filling the screen, with
+the workspace's row of tools put away until Remote's "Workspace" is tapped (`startWithComputers`
+in ios/DuoDesk/Desk/DeskShell.swift); 1.1 opens the same way. The Dualtop app (from 1.1) shows
+this page's address, so the page must stay at /pc.
 {% endcomment %}
 
 # Dualtop for Windows
@@ -21,7 +23,7 @@ The free program for your PC that the [Dualtop app](https://apps.apple.com/app/i
 
 1. **Download it on the PC** with the link above, and open the file.
 2. **Let Windows run it.** Windows asks a few questions first; each one is described below, so nothing is a surprise.
-3. **Pair your phone.** A page opens on the PC with a code. In Dualtop on the phone, open **Remote** (the first tool along the bottom) and choose **Add a computer**, then **Dualtop for Windows**, then **Pair with your PC**, and scan the code.
+3. **Pair your phone.** A page opens on the PC with a code. Dualtop on the phone opens on **Remote**, the list of your computers: choose **Add a computer**, then **Dualtop for Windows**, then **Pair with your PC**, and scan the code. (If its workspace is showing instead, Remote is the first tool in the row along the bottom.)
 
 The phone and the PC need to be on the same network (your home Wi-Fi, say), or joined by your own VPN. Dualtop has no servers in between.
 
